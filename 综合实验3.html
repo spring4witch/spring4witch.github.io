@@ -1,0 +1,27 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title></title>
+<script language="Javascript">
+function pd(){
+	var url=prompt("请输入网站名称：")
+	if(url=="中国石油大学"){
+		window.location.replace("http://www.cup.edu.cn")
+		windows.event.returnValue=false
+	}
+	else if(url=="中国政法大学"){
+		window.location.replace("http://www.cupl.edu.cn")
+		windows.event.returnValue=false
+	}
+	else{
+		alert("请正确输入网站名称")
+		windows.event.returnValue=false
+	}
+}
+</script>
+</head>
+<body>
+<button type="button" onclick="pd()" id="s">链接</button>
+
+</body>
+</html>
